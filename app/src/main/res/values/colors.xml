@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#850f51</color>
+    <color name="colorSecondary">#f57d05</color>
+    <color name="colorAccent">#e0ad1f</color>
+    <color name="colorNotEnabled">#4Dbdb9b9</color>
+    <color name="colorEditTextFocused">#f7e6e7</color>
+    <color name="colorEditTextPressed">#fac5c9</color>
+    <color name="colorGoogleBlue">#4285F4</color>
+    <color name="colorGoogleRed">#EA4335</color>
+    <color name="colorGoogleYellow">#FBBC04</color>
+    <color name="colorGoogleGreen">#34A853</color>
+
+
+</resources>

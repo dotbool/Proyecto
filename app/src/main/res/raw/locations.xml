@@ -1,0 +1,17 @@
+<Locations>
+    <location>
+        <latitude>37.3824559</latitude>
+        <longitude>-5.9981335</longitude>
+        <name>Torre del oro</name>
+    </location>
+    <location>
+        <latitude>37.3834274</latitude>
+        <longitude>-6.0015421</longitude>
+        <name>Plaza del Altozano</name>
+    </location>
+    <location>
+        <latitude>37.3852384</latitude>
+        <longitude>-5.9949784</longitude>
+        <name>Arco del Postigo</name>
+    </location>
+</Locations>

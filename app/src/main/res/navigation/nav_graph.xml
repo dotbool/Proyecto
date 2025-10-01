@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/navigation_ongoing"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="martinezruiz.javier.teatrocallejero.ui.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home"
+        >
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_ongoing"
+        android:name="martinezruiz.javier.teatrocallejero.ui.OngoingFragment"
+        android:label="@string/ongoing"
+        tools:layout="@layout/fragment_ongoing"
+        />
+
+    <fragment
+        android:id="@+id/navigation_finished"
+        android:name="martinezruiz.javier.teatrocallejero.ui.FinishedFragment"
+        android:label="@string/finished"
+        tools:layout="@layout/fragment_finished"
+        />
+
+    <fragment
+        android:id="@+id/navigation_characters"
+        android:name="martinezruiz.javier.teatrocallejero.ui.CharactersFragment"
+        android:label="@string/characters"
+        tools:layout="@layout/fragment_characters"
+        />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="martinezruiz.javier.teatrocallejero.ui.SettingsFragment"
+        android:label="@string/settings"
+        />
+
+
+
+</navigation>

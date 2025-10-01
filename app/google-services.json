@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "884826466713",
+    "project_id": "teatrocallejero",
+    "storage_bucket": "teatrocallejero.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884826466713:android:bd8dc053eb0bb176b94b08",
+        "android_client_info": {
+          "package_name": "martinezruiz.javier.teatrocallejero"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "884826466713-ota27bv5odbjdc4982nbti397k2td36o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "martinezruiz.javier.teatrocallejero",
+            "certificate_hash": "235b4bfad4a97bf489dd3795b03069af2bd89116"
+          }
+        },
+        {
+          "client_id": "884826466713-521p0e3v49jopuidttpc39qv9nc1s6i2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJqbuewH7Ioyt90BuXKEMLzeelfG4hBHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "884826466713-521p0e3v49jopuidttpc39qv9nc1s6i2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

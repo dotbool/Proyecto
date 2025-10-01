@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <inset android:insetLeft="0dp" android:insetTop="0dp" android:insetBottom="0dp" android:insetRight="0dp" >
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/black"/>
+        </shape>
+        </inset>
+    </item>
+    <item>
+        <inset android:insetLeft="4%" android:insetTop="4%" android:insetBottom="4%"
+            android:insetRight="60%" >
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/colorGoogleGreen"/>
+        </shape>
+        </inset>
+    </item>
+    <item>
+        <inset android:insetLeft="8%" android:insetTop="8%" android:insetBottom="8%"
+            android:insetRight="64%" >
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/colorGoogleBlue"/>
+        </shape>
+        </inset>
+    </item>
+    <item>
+        <inset android:insetLeft="12%" android:insetTop="12%" android:insetBottom="12%"
+            android:insetRight="68%" >
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/colorGoogleYellow"/>
+        </shape>
+        </inset>
+    </item>
+    <item>
+
+        <inset android:insetLeft="16%" android:insetTop="16%" android:insetBottom="16%"
+            android:insetRight="72%" >
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/colorGoogleRed"/>
+        </shape>
+        </inset>
+    </item>
+    <item>
+
+        <inset android:insetLeft="20%" android:insetTop="20%" android:insetBottom="20%"
+            android:insetRight="0%" >
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/black"/>
+        </shape>
+        </inset>
+    </item>
+
+</layer-list>

@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/activity_login"
+    >
+<View
+    android:id="@+id/modal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    android:clickable="true"
+    android:focusable="true"
+    android:visibility="gone"
+    android:background="@color/colorNotEnabled"
+    >
+
+</View>
+
+
+    <ImageView
+        android:id="@+id/login_img"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/login_img"
+        app:layout_constraintDimensionRatio="w,1:1"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_75"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_25"
+        app:layout_constraintTop_toBottomOf="@id/guideline_h_05"
+        app:layout_constraintBottom_toTopOf="@+id/guideline_h_25"
+        >
+
+    </ImageView>
+
+
+    <TextView
+        android:id="@+id/tv_username"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/guideline_h_25"
+        android:text="Username"
+        style="@style/tv_TextStyle"
+        >
+    </TextView>
+
+    <EditText
+        android:id="@+id/et_username"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/tv_username"
+        android:background="@drawable/rounded_edittext"
+        style="@style/editTextStyle"
+        android:backgroundTint="@color/edit_text_color_list"
+
+        >
+
+    </EditText>
+
+    <TextView
+        android:id="@+id/text_view_password"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/et_username"
+        android:text="password"
+        style="@style/tv_TextStyle"
+        >
+    </TextView>
+
+    <EditText
+        android:id="@+id/edit_text_password"
+        android:inputType="textPassword"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/text_view_password"
+        android:background="@drawable/rounded_edittext"
+        style="@style/editTextStyle"
+        android:backgroundTint="@color/edit_text_color_list"
+        >
+
+    </EditText>
+
+    <TextView
+        android:id="@+id/text_view_forgot_pass"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/edit_text_password"
+        android:text="Forgot password"
+        style="@style/default_text_view_TextStyle"
+        android:gravity="end"
+        >
+    </TextView>
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrier_buttons"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="text_view_forgot_pass, guideline_h_65"
+
+        />
+
+    <Button
+        android:id="@+id/button_login"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/guideline_h_65"
+        app:layout_constraintDimensionRatio="w,5:1"
+        style="@style/button_login_Style"
+        android:text="login"
+        >
+
+    </Button>
+
+    <Button
+        android:id="@+id/button_create_account"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="create account"
+        app:layout_constraintDimensionRatio="w,5:1"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintTop_toBottomOf="@id/button_login"
+        style="@style/button_secondary_Style"
+        >
+
+    </Button>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button_google_login"
+        style="@style/button_app_login_Style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/guideline_v_15"
+        app:layout_constraintEnd_toStartOf="@id/guideline_v_85"
+        app:layout_constraintTop_toBottomOf="@id/button_create_account"
+        android:background="@drawable/google_button_vertical"
+        app:layout_constraintDimensionRatio="w,5:1"
+        android:textAllCaps="false"
+        android:text="login with google"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        >
+    </androidx.appcompat.widget.AppCompatButton>
+
+
+
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_v_15"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    app:layout_constraintGuide_percent=".15" />
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_v_25"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    app:layout_constraintGuide_percent=".25" />
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_v_75"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    app:layout_constraintGuide_percent=".75" />
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_v_85"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    app:layout_constraintGuide_percent=".85" />
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_h_05"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    app:layout_constraintGuide_percent=".05" />
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_h_25"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    app:layout_constraintGuide_percent=".20" />
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_h_65"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    app:layout_constraintGuide_percent=".65" />
+
+    <androidx.constraintlayout.widget.Guideline
+    android:id="@+id/guideline_h_95"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    app:layout_constraintGuide_percent=".95" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
